@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pdfplumber
+pytesseract
+pillow
+requests
+openai
+python-dotenv
